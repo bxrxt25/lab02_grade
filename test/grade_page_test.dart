@@ -23,7 +23,7 @@ void main() {
         (tester) async {
       await pumpAt(tester, portrait);
       expect(find.textContaining('Lab L2'), findsOneWidget);
-      expect(find.text('Average: 71.3 ยท B'), findsOneWidget);
+      expect(find.text('Average: 71.3 · B'), findsOneWidget);
       expect(find.byType(ResultCard), findsNWidgets(3));
       final a = tester.getTopLeft(find.byType(ResultCard).at(0));
       final b = tester.getTopLeft(find.byType(ResultCard).at(1));
